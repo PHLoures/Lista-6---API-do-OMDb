@@ -1,0 +1,52 @@
+body {
+    font-family: Arial;
+    text-align: center;
+    padding: 20px;
+}
+
+input {
+    padding: 8px;
+    width: 200px;
+}
+
+button {
+    padding: 8px;
+    cursor: pointer;
+}
+
+#poster {
+    margin-top: 10px;
+    width: 200px;
+}
+
+#matriz {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.linha {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.celula {
+    border: 1px solid black;
+    padding: 10px;
+    width: 50px;
+}
+
+/* Cores por nota */
+.verde {
+    background-color: lightgreen;
+}
+
+.amarelo {
+    background-color: khaki;
+}
+
+.vermelho {
+    background-color: lightcoral;
+}
